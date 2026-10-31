@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Paula Curto – Social Media & Content Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:ital,wght@0,600;0,700;0,800;1,600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#FAFAF8;--fg:#0A0A0A;--card:#fff;--lime:#DFFF00;--pink:#FF6BCE;--blk:#0A0A0A;--char:#1F1F1F;--gray:#A3A3A3;--line:#E4E4E0;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#121212;--fg:#FAFAF8;--card:#1F1F1F;--line:#333;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#121212;--fg:#FAFAF8;--card:#1F1F1F;--line:#333;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:400 1rem/1.6 Inter,system-ui,sans-serif}
+.w{max-width:1100px;margin:0 auto;padding:0 18px}
+h1,h2,h3{font-family:Poppins,Inter,sans-serif;margin:0;line-height:1.05;letter-spacing:-.03em}
+h1{font-weight:800;font-size:clamp(2.4rem,7vw,4.6rem)}
+h2{font-weight:700;font-size:clamp(1.7rem,4.2vw,2.8rem);margin-bottom:14px}
+h3{font-weight:600;font-size:1.05rem;margin:14px 0 4px;letter-spacing:-.01em}
+nav{display:flex;justify-content:space-between;align-items:center;padding:20px 0;font:700 1.1rem Poppins,sans-serif}
+nav a{color:var(--fg);text-decoration:none;margin-left:20px;font:500 .9rem Inter,sans-serif}
+nav a.on{border-bottom:2px solid var(--lime)}
+.kick{font:600 .72rem Inter,sans-serif;letter-spacing:.16em;text-transform:uppercase;margin-bottom:14px}
+.btn{display:inline-block;background:var(--lime);color:#0A0A0A;font:600 .95rem Inter,sans-serif;padding:12px 24px;border-radius:99px;text-decoration:none;margin-top:18px}
+.blk{background:var(--blk);color:#FAFAF8}.blk .kick{color:var(--lime)}
+.pk{background:var(--pink);color:#0A0A0A}.lm{background:var(--lime);color:#0A0A0A}
+.box{border-radius:22px;padding:clamp(20px,4vw,40px);position:relative;overflow:hidden}
+.out{background:var(--card);border:1px solid var(--line);color:var(--fg)}
+.row{display:grid;gap:14px;margin-bottom:14px}
+.hero{grid-template-columns:1.25fr 1fr;align-items:stretch}
+.two{grid-template-columns:1fr 1fr}.three{grid-template-columns:repeat(3,1fr)}
+.ab{grid-template-columns:1.1fr 1.3fr;align-items:stretch}
+@media(max-width:760px){.hero,.two,.three,.ab,.cs{grid-template-columns:1fr!important}}
+.p{color:var(--pink)}
+.lead{max-width:430px;color:#d8d8d4;margin-top:16px}
+.ph{background:#EDEDE8 center/cover;border-radius:18px;position:relative;display:flex;align-items:center;justify-content:center;text-align:center;font-size:.76rem;color:var(--gray);padding:10px;min-height:180px;border:2px dashed var(--gray)}
+.ph:after{content:attr(data-label)}
+.ph.has{border:0}.ph.has:after{content:none}
+.tall{aspect-ratio:4/5;min-height:0}
+.d{position:absolute;z-index:3;pointer-events:none;height:auto}
+.stat b{display:block;font:800 clamp(2.2rem,5vw,3.4rem)/1 Poppins,sans-serif;letter-spacing:-.04em}
+.stat b{margin-bottom:14px}.row.three>.stat{min-height:170px;padding:30px}
+.stat span{font-size:.9rem}
+.tags span{display:inline-block;border:1.5px solid currentColor;border-radius:99px;padding:2px 12px;font-size:.78rem;font-weight:600;margin:0 6px 6px 0}
+.cs{display:grid;grid-template-columns:1.1fr 1fr;gap:28px;align-items:center}
+.cs p{margin:0 0 6px;font-size:.93rem}
+.phones{display:flex;gap:12px;justify-content:center}
+.phone{flex:1;max-width:150px;aspect-ratio:9/16;min-height:0;padding:0;border:8px solid #0A0A0A;border-radius:30px;overflow:hidden;background-color:#fff;box-shadow:0 0 0 3px #FAFAF8,0 14px 28px rgba(0,0,0,.4)}
+.phone:before{content:'';position:absolute;top:5px;left:50%;transform:translateX(-50%);width:34%;height:8px;border-radius:99px;background:#0A0A0A;z-index:4}
+.ph video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.cap{text-align:center;font:600 .75rem Inter,sans-serif;letter-spacing:.12em;margin-top:10px}
+.shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-top:16px}
+.shots .ph{aspect-ratio:4/3;min-height:0;overflow:hidden}.shots .ph.wide{aspect-ratio:16/9}
+.todo{display:inline-block;border:1.5px dashed var(--pink);color:var(--pink);border-radius:99px;padding:0 10px;font-size:.8em;font-weight:600}
+.pk .todo,.lm .todo{border-color:#0A0A0A;color:#0A0A0A}
+.note{font:600 italic 1.25rem Poppins,sans-serif;transform:rotate(-4deg);display:inline-block;color:var(--pink);margin-top:14px}
+.step b{font:800 1.8rem Poppins,sans-serif;color:var(--pink);display:block}
+.tool span{display:inline-block;background:var(--blk);color:#FAFAF8;border-radius:99px;padding:2px 12px;font-size:.8rem;margin:0 6px 6px 0}
+.tl{font-size:.82rem;font-weight:600;margin-bottom:4px}
+@media(max-width:980px){.hm{display:none}}
+.cta h2{font-size:clamp(2rem,6vw,3.6rem)}
+.qt{font:600 1.15rem/1.4 Poppins,sans-serif;margin:0 0 14px}.who{margin:0;font-size:.85rem}
+.step h3{margin:8px 0 6px}.step p{margin:0;font-size:.92rem}
+.tool{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}.tool span{margin:0;padding:5px 14px;font-size:.86rem}
+.ab .box{overflow:visible}.ab .box p{font-size:1.02rem}
+.git{font-size:1.3rem;margin-top:24px;position:relative;z-index:4}
+.cta-btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px;position:relative;z-index:4}.cta-btns .btn{margin-top:0}
+.pkb{background:var(--pink)!important}.olb{background:transparent!important;color:#FAFAF8!important;border:1.5px solid #FAFAF8}
+img,video{max-width:100%}
+@media(max-width:900px){.hero,.ab,.cs{grid-template-columns:1fr!important}.hero>.ph,.ab>.ph{max-width:520px;width:100%;justify-self:center}}
+@media(max-width:600px){.w{padding:0 12px}nav{flex-wrap:wrap;gap:6px}nav a{margin-left:0;margin-right:14px}.box{border-radius:18px}.phones{gap:8px}.cta-btns .btn{flex:1 1 100%;text-align:center}.row{gap:12px}}
+.ab>.ph{aspect-ratio:auto;min-height:420px;background-size:contain;background-repeat:no-repeat;background-color:#DFFF00}
+@media(max-width:900px){.ab>.ph{aspect-ratio:4/5;min-height:0}}
+.cta-info{position:relative;z-index:4;margin-top:12px}.cta-info p{margin:0 0 6px;font:600 1.05rem Poppins,sans-serif;color:#FAFAF8;user-select:all}.cta-info span{display:inline-block;min-width:64px;font:600 .72rem Inter,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--lime);margin-right:10px}
+footer{text-align:center;color:var(--gray);font-size:.8rem;padding:20px 0 40px}
+</style></head><body>
+<div class="w">
+<nav><span>paula curto</span><div><a class="on" href="#top">Home</a><a href="#about">About</a><a href="#work">Work</a><a href="#contact">Contact</a></div></nav>
+
+<div class="row hero" id="top">
+<header class="box blk"><div class="kick">Social media · Content creation · Madrid → London</div>
+<h1>Creative content for <span class="p">real brands.</span></h1>
+<p class="lead">I turn ideas into short-form video, platform-native copy and on-brand visuals, for tech and lifestyle brands that want to be watched.</p>
+<a class="btn" href="#work">View my work →</a>
+<img class="d hm" alt="" src="assets/img/doodles/sparkle.png" style="right:30px;bottom:18px;width:40px"></header>
+<div class="ph tall" data-img="assets/img/hero.jpg" data-label="assets/img/hero.jpg"><img class="d" alt="" src="assets/img/doodles/crown.png" style="left:-6px;top:-8px;width:80px"><img class="d" alt="" src="assets/img/doodles/heart_rays.png" style="right:10px;bottom:10px;width:90px"></div></div>
+
+<div class="row three">
+<div class="box lm stat"><b>2.2M</b><span>followers on the global channels I support at Make</span></div>
+<div class="box pk stat"><b>6 yrs</b><span>in music social media, including as social media assistant at Warner Music Spain</span></div>
+<div class="box blk stat"><b>6</b><span>platforms, each with its own native format</span><img class="d" alt="" src="assets/img/doodles/sparkle.png" style="right:14px;top:14px;width:36px"></div></div>
+
+<div class="row ab" id="about">
+<div class="ph tall" data-img="assets/img/about.jpg" data-label="assets/img/about.jpg"><img class="d" alt="" src="assets/img/doodles/same_girl.png" style="left:8px;bottom:8px;width:150px"><img class="d" alt="" src="assets/img/doodles/asterisk.png" style="right:10px;top:10px;width:50px"></div>
+<div class="box out"><div class="kick">01 / About</div><h2>Hi! I’m Paula.</h2>
+<p>I’m a social media and content creator on the global social team at Make (a Celonis company), an automation SaaS platform with 2.2M followers across six channels.</p>
+<p>I script, shoot, edit and publish short-form video, design on-brand visuals in Figma and write copy that makes technical products easy to understand. I also write social copy with AI search in mind, aiming to help Make show up well when people ask ChatGPT, Gemini and Claude about automation.</p>
+<p>I started out as the drummer for Pol 3.14, a Spanish artist. When he saw the social channels I was running for my own band, Echo, he referred me to Warner Music Spain, where I joined as social media assistant for his channels. Then came a degree in Chinese, a semester at National Taiwan University and a Master’s in Digital Marketing with a prize-winning thesis.</p>
+<p>My friends say I’m like Barbie: “You can do whatever you want”. I take that as a brief.</p>
+<div class="tool"><span>CapCut</span><span>Final Cut Pro</span><span>Figma</span><span>Premiere Pro</span><span>Photoshop</span><span>InDesign</span><span>GA4</span><span>Meta Ads</span><span>Google Ads</span><span>SEO</span><span>SEM</span><span>LLM marketing (ChatGPT, Gemini, Claude)</span><span>Notion</span><span>Make</span></div>
+</div></div>
+
+<div id="work"></div>
+<div class="row"><div class="box blk"><div class="cs"><div>
+<div class="kick">02 / Case study</div><h2>Make × Waves 26</h2>
+<p><b>Brand:</b> Make (a Celonis company) · B2B SaaS, automation · Global team, Madrid</p>
+<div class="tags"><span>YouTube</span><span>TikTok</span><span>LinkedIn</span><span>Instagram</span><span>X</span></div>
+<h3 class="p">Goal</h3><p>Capture the energy of Make’s biggest event and make it worth watching for everyone who wasn’t there, on every channel.</p>
+<h3 class="p">Approach</h3><p>I covered the event on site and, the same day, filmed, wrote, edited and published content for several platforms, adapting format, length and tone to each one.</p>
+<p><b>My role:</b> filming, copywriting, editing, publishing</p></div>
+<div><div class="phones" style="position:relative;margin-top:56px"><img class="d" alt="" src="assets/img/doodles/crown.png" style="left:calc(50% - 130px);top:-56px;width:96px">
+<div class="ph phone" data-img="assets/img/waves-1.jpg" data-video="assets/video/waves-1.mp4" data-label="waves-1"></div>
+<div class="ph phone" data-img="assets/img/waves-2.jpg" data-video="assets/video/waves-2.mp4" data-label="waves-2"></div>
+<div class="ph phone" data-img="assets/img/waves-3.jpg" data-video="assets/video/waves-3.mp4" data-label="waves-3"></div></div>
+<div class="cap p">REELS &amp; SHORTS</div></div></div></div></div>
+
+<div class="row"><div class="box pk"><div class="cs"><div><div class="kick">03 / Short-form video</div><h2>Explainers &amp; trends</h2>
+<p>Product explainers, trend formats and employee content, owned from concept to final cut in CapCut and Final Cut Pro.</p>
+<p><b>My role:</b> script, shoot, edit, copy</p></div>
+<div class="phones"><div class="ph phone" data-img="assets/img/explainer.jpg" data-video="assets/video/explainer.mp4" data-label="explainer"></div><div class="ph phone" data-img="assets/img/trend.jpg" data-video="assets/video/trend.mp4" data-label="trend"></div><div class="ph phone" data-img="assets/img/employee.jpg" data-video="assets/video/employee.mp4" data-label="employee"></div></div></div>
+<img class="d hm" alt="" src="assets/img/doodles/sparkle.png" style="right:16px;bottom:8px;width:34px"></div></div>
+<div class="row"><div class="box lm"><div class="cs" style="grid-template-columns:.8fr 1.2fr"><div><div class="kick">04 / Design</div><h2>Figma graphics</h2>
+<p>Static and animated visuals for organic posts, launches and product updates, always on-brand.</p></div>
+<div class="shots" style="grid-template-columns:1fr;margin-top:0"><div class="ph" data-img="assets/img/graphic-1.jpg" data-label="graphic-1"></div><div class="ph wide" data-img="assets/img/graphic-2.jpg" data-video="assets/video/graphic-2.mp4" data-label="graphic-2"></div></div></div>
+<img class="d hm" alt="" src="assets/img/doodles/asterisk.png" style="left:24px;bottom:20px;width:50px"></div></div>
+
+<div class="row"><div class="box out"><div class="kick">05 / AI agent</div><h2>My AI community agent</h2>
+<p style="max-width:760px">Our team got notifications from all our other social channels, but not from YouTube, because the channel was linked to a different email. We couldn’t see what our community was asking, needing or saying about us there. So I built an AI agent in Make that works as our community assistant: it watches YouTube for new comments, uses Gemini to draft three reply options, and posts everything to our Slack channel with a button straight to the video. The team just picks, tweaks and replies.</p>
+<div class="tags"><span>AI agents</span><span>Make</span><span>Gemini</span><span>Slack</span><span>YouTube</span></div>
+<div style="display:grid;gap:14px;margin-top:18px;max-width:900px"><img src="assets/img/automation.png" alt="Make scenario: YouTube, Gemini, JSON, Iterator, Tools, Data store, Slack" style="display:block;width:100%;height:auto;border-radius:14px;border:1px solid var(--line)"><img src="assets/img/automation-result.png" alt="Slack message with the comment and three reply options by Gemini" style="display:block;width:100%;height:auto;border-radius:14px;border:1px solid var(--line);max-width:640px"></div></div></div>
+
+<div class="row"><div class="box blk"><img class="d hm" alt="" src="assets/img/doodles/progress.png" style="right:24px;top:20px;width:150px"><div class="kick">06 / Social proof</div><h2>Real results, <span class="p">for your brand.</span></h2>
+<div class="row three" style="margin-top:18px"><div class="box lm stat"><b>66.8K</b><span>views on Make’s TikTok in 2026, almost all after I reactivated the inactive account in March (followers 28 → 84)</span></div><div class="box pk stat"><b>~7x</b><span>reactions on the Make CLI launch post I wrote the copy for: 410 vs a usual 30–60 on a 117K-follower LinkedIn page</span></div><div class="box out stat"><b>~2.5x</b><span>reactions on my Make OS launch video from Waves ’26: 148 vs a usual 30–60</span></div></div>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;align-items:start;margin-top:16px"><figure style="margin:0"><img src="assets/img/analytics-1.jpg" alt="TikTok analytics overview, Dec 2025 to Oct 2026" style="display:block;width:100%;height:auto;border-radius:12px"><figcaption style="font-size:.8rem;color:#d8d8d4;margin-top:8px">TikTok, Dec 2025 – Oct 2026. The first peak (Mar 16) is when I took over.</figcaption></figure><figure style="margin:0"><img src="assets/img/analytics-3.jpg" alt="LinkedIn post: Make CLI launch" style="display:block;width:100%;height:auto;border-radius:12px"><figcaption style="font-size:.8rem;color:#d8d8d4;margin-top:8px">Make CLI launch post I wrote the copy for: 410 reactions.</figcaption></figure><figure style="margin:0"><img src="assets/img/analytics-2.jpg" alt="LinkedIn post: Make OS launch at Waves 26" style="display:block;width:100%;height:auto;border-radius:12px"><figcaption style="font-size:.8rem;color:#d8d8d4;margin-top:8px">Make OS launch video I made: 148 reactions.</figcaption></figure></div></div></div>
+
+<div class="row three" style="grid-template-columns:repeat(auto-fit,minmax(200px,1fr))">
+<div class="box out"><div class="tl">Feb 2026 – Present</div><h3>Make (Celonis)</h3><p>Social Media Marketing Intern on the global social team.</p></div>
+<div class="box out"><div class="tl">Aug 2018 – Aug 2021</div><h3>Warner Music Spain</h3><p>Social Media Assistant for Pol 3.14: content planning, photo and video, community management, and release and tour announcements. Grew his Instagram to 8K.</p></div><div class="box out"><div class="tl">Aug 2017 – Aug 2021</div><h3>Pol 3.14 · Warner Music Spain</h3><p>Drummer in Pol 3.14’s live band on national tours and festivals, including Joy Eslava and La Riviera.</p></div>
+<div class="box out"><div class="tl">Sep 2015 – Aug 2021</div><h3>ECHO music</h3><p>Social Media Manager for my own band: built our presence from scratch, created photo, video and copy, and promoted releases and gigs.</p></div></div>
+
+<div class="row"><div class="box out"><img class="d hm" alt="" src="assets/img/doodles/small_steps.png" style="right:24px;top:16px;width:90px"><div class="kick">07 / How I think</div><h2>A brief for a brand I love: Ramp</h2>
+<div class="row three" style="grid-template-columns:repeat(auto-fit,minmax(210px,1fr));margin:0">
+<div class="step"><b>01</b><h3>Audience</h3><p>Finance teams who buy Ramp, plus everyone who has ever filed an expense report. They scroll TikTok and Instagram for entertainment, not for software.</p></div>
+<div class="step"><b>02</b><h3>Insight</h3><p>Ramp doesn’t sell the product, it sells the pain the product removes. Expense reports are hated by everyone, so the pain is the hook. Its livestream with an actor from The Office reportedly reached 112M views.</p></div>
+<div class="step"><b>03</b><h3>Pillars</h3><p>Pain-point skits on TikTok and Reels. Ramp’s spending data as short plain-English explainers. Employee-led product shorts on LinkedIn and YouTube.</p></div>
+<div class="step"><b>04</b><h3>Measure</h3><p>Watch time and completion on the skits, shares and saves per post, and how many viewers are in finance roles on LinkedIn.</p></div></div>
+<p class="who" style="margin-top:16px"><b>My post idea:</b> a 15-second Reel, “POV: it’s the 30th and finance is chasing your receipts”, ending with the same task done in one tap.</p>
+<p class="who" style="margin-top:6px;color:var(--gray)">Why Ramp: a B2B product that looks hard to sell, made watchable. Context from State of Brand, Apr 2026. The content ideas are my own.</p></div></div>
+
+<div class="row two"><div class="box pk"><div class="kick">08 / What people say</div><p class="qt">“Paula combines creative instincts with a clear understanding of brand and tone of voice. She takes feedback well and moves fast.”</p><p class="who"><b>Isabella Sevilla</b><br>Social Media Manager at Make</p></div><div class="box lm"><div class="kick">08 / What people say</div><p class="qt">“Paula and I film videos for Make together regularly. She comes prepared, and makes the process easy for the person on camera.”</p><p class="who"><b>Martin Hýravý</b><br>AI Adoption &amp; Enablement at Make</p></div></div>
+
+<div class="row" id="contact"><div class="box blk cta"><div class="kick">Let’s work together</div><h2>Hiring for social <span class="p">in London?</span></h2>
+<p class="lead">Moving to London and open to social media and content roles.</p>
+<h3 class="git">Get in touch</h3>
+<div class="cta-info"><p><span>Email</span>paulacurtocarrasco@gmail.com</p><p><span>Phone</span>+34 636 186 308</p><a class="btn" href="https://linkedin.com/in/paula-curto-6182405b" target="_blank" rel="noopener" style="margin-top:10px">LinkedIn →</a></div>
+<img class="d hm" alt="" src="assets/img/doodles/content_connection.png" style="right:70px;bottom:110px;width:190px"><img class="d hm" alt="" src="assets/img/doodles/heart_rays.png" style="right:24px;bottom:12px;width:90px"></div></div>
+<footer>© 2026 Paula Curto</footer></div>
+<script>
+document.querySelectorAll('[data-img]').forEach(function(el){var i=new Image();i.onload=function(){el.style.backgroundImage='url('+el.dataset.img+')';el.classList.add('has')};i.src=el.dataset.img});
+document.querySelectorAll('[data-video]').forEach(function(el){var v=document.createElement('video');v.muted=true;v.defaultMuted=true;v.loop=true;v.autoplay=true;v.playsInline=true;v.setAttribute('playsinline','');v.setAttribute('muted','');v.preload='auto';v.src=el.dataset.video;v.addEventListener('loadeddata',function(){el.style.backgroundImage='none';el.classList.add('has');el.appendChild(v);var p=v.play();if(p)p.catch(function(){})})});
+</script></body></html>
